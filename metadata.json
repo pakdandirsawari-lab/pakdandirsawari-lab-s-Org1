@@ -1,0 +1,6 @@
+{
+  "name": "pakdandirsawari — Tourism Management System",
+  "description": "Complete travel agency management system for tour bookings, customers, payments, expenses, packages, staff, partners, and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
